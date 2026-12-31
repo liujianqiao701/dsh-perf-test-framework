@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Performance testing gauge">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#0f172a"/>
+  <path d="M13 44a19 19 0 0 1 38 0" fill="none" stroke="#38bdf8" stroke-width="5" stroke-linecap="round"/>
+  <path d="M13 44h4M22 29l3 2M42 31l3-2M51 44h-4" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+  <path d="M32 43l9-14" stroke="#f8fafc" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="32" cy="43" r="4" fill="#f8fafc"/>
+  <path d="M18 53h28" stroke="#22c55e" stroke-width="3" stroke-linecap="round"/>
+</svg>

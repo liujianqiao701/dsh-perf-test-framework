@@ -1,0 +1,7 @@
+# dsh-perf-test-framework bundle patch：挂载「性能测试」宿主插件。
+#
+# 只在宿主侧运行：注册 5 个 perf_* 工具（perf_plan / perf_run / perf_discover / perf_concurrency / perf_status）、1 个性能测试 runtime skill、一段触发提示与 /perf-status 命令。
+# 不注册客户端 UI 资源。
+- insert:
+    - id: perf-test-framework
+      name: 'dsh-perf-test-framework'

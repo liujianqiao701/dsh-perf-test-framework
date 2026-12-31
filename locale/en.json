@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Performance testing (JMeter)",
+    "description": "Performance-testing plugin for the test-framework: runs concurrency, load, stress and soak tests through non-GUI JMeter, produces a full report (metrics, hardware, environment, optimization advice) and archives every run under the product-level _性能测试 folder.",
+    "detail": "docs/DETAIL.md"
+  }
+}

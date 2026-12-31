@@ -1,0 +1,75 @@
+{
+  "name": "dsh-perf-test-framework",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "DeepSeek Harness 性能测试插件（JMeter 驱动，内置便携 JRE + JMeter，无需本机安装）：先收集前置条件与耗时预估，再生成并执行基准/负载/压力/稳定性/并发/尖峰/容量/可扩展性测试；支持用 Playwright 探索模块或整产品页面抓取 XHR/fetch 接口清单，逐接口做并发阶梯求最大安全并发；输出完整报告、优化建议与可导入 JMeter GUI 的脚本，产物统一归档到产品级 _性能测试 目录。",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "performance",
+    "performance-testing",
+    "jmeter",
+    "load-test",
+    "stress-test",
+    "stress",
+    "soak",
+    "concurrency",
+    "api-discovery",
+    "test-framework"
+  ],
+  "author": "liujianqiao",
+  "license": "MIT",
+  "homepage": "https://github.com/liujianqiao701/dsh-perf-test-framework",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/liujianqiao701/dsh-perf-test-framework.git"
+  },
+  "bugs": {
+    "url": "https://github.com/liujianqiao701/dsh-perf-test-framework/issues"
+  },
+  "main": "lib/index.js",
+  "bin": {
+    "dsh-perf-test-framework": "lib/cli.js"
+  },
+  "exports": {
+    ".": "./lib/index.js",
+    "./perf": "./lib/perf.js",
+    "./jmeter": "./lib/jmeter.js",
+    "./stats": "./lib/stats.js",
+    "./discover": "./lib/discover.js",
+    "./report": "./lib/report.js",
+    "./hardware": "./lib/hardware.js",
+    "./skills": "./lib/skills.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "test",
+    "docs",
+    "locale",
+    "vendor",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/perf.test.mjs",
+    "doctor": "node lib/cli.js doctor",
+    "status": "node lib/cli.js status",
+    "help": "node lib/cli.js help"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.4.0-rc.1 <0.5.0-0"
+  }
+}
